@@ -1,0 +1,6 @@
+{
+  "name": "Chaos Factory",
+  "description": "A vibrant 2D cartoon platformer starring Bobo across 5 crazy worlds and 50 chaotic levels with power-ups, Time Attack, Endless Chaos, and Daily Challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
